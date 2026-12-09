@@ -47,6 +47,7 @@ import {
 import {
     createBrowserRouter,
     RouterProvider,
+    Navigate,
     Outlet,
     useLocation,
     useNavigate,
@@ -91,6 +92,20 @@ import {
     locationIntelligenceAtom,
     warehouseStatusColors
 } from "./store";
+
+import MarketingPage from "./pages/marketing/MarketingPage";
+import EasyWMS from "./pages/help/EasyWMS";
+import { AuthProvider } from "./auth/AuthProvider";
+import { ProtectedRoute } from "./auth/ProtectedRoute";
+import { WarehouseGuard } from "./auth/WarehouseGuard";
+import { canEditLayoutAtom, warehouseDataAtom } from "./store/warehouseSession";
+import Login from "./pages/auth/Login";
+import Register from "./pages/auth/Register";
+import ForgotPassword from "./pages/auth/ForgotPassword";
+import ResetPassword from "./pages/auth/ResetPassword";
+import AuthCallback from "./pages/auth/AuthCallback";
+import Onboarding from "./pages/onboarding/Onboarding";
+import Warehouses from "./pages/warehouses/Warehouses";
 
 /* =========================================================
    WCM — WAREHOUSE INTELLIGENCE COMMAND CENTER
@@ -3385,66 +3400,410 @@ function NotFoundPage() {
    16. ENTERPRISE ROUTER
    ========================================================= */
 
+// Keep disabled until warehouse-scoped hydration and writes are verified.
+const CLOUD_INTEGRATION_READY = import.meta.env.DEV;
+
+function LayoutEditorGuard() {
+    const canEdit = useAtomValue(canEditLayoutAtom);
+    return canEdit ? <Outlet /> : <Navigate to="/" replace />;
+}
+
+function CloudIntegrationGuard() {
+    const data = useAtomValue(warehouseDataAtom);
+    const navigate = useNavigate();
+
+    if (!data) {
+        return <Navigate to="/warehouses" replace />;
+    }
+
+    if (CLOUD_INTEGRATION_READY) {
+        return <Outlet />;
+    }
+
+    return (
+        <Box sx={{ maxWidth: 800, mx: "auto", p: { xs: 2, md: 4 }, mt: 5 }}>
+            <Stack spacing={3}>
+                <Typography variant="overline" color="primary" fontWeight={800}>
+                    WCM Intelligence
+                </Typography>
+                <Typography variant="h4">Warehouse Workspace</Typography>
+                <Alert severity="success">
+                    Connected to {data.warehouse.name}.
+                </Alert>
+                <Card>
+                    <CardContent>
+                        <Typography variant="h5">{data.warehouse.name}</Typography>
+                        <Typography color="text.secondary">
+                            Authorized warehouse workspace
+                        </Typography>
+                    </CardContent>
+                </Card>
+                <Alert severity="warning">
+                    The original warehouse store requires its Supabase data adapter.
+                    Operational pages remain disabled until warehouse-scoped reads
+                    and writes are connected and verified.
+                </Alert>
+                <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
+                    <Button variant="contained" onClick={() => navigate("/warehouses")}>
+                        Return to Warehouses
+                    </Button>
+                    <Button variant="outlined" onClick={() => navigate("/onboarding")}>
+                        Create Workspace
+                    </Button>
+                </Stack>
+            </Stack>
+        </Box>
+    );
+}
+
 const router = createBrowserRouter([
+    // ========================================================
+    // PUBLIC AUTHENTICATION ROUTES
+    // ========================================================
+
     {
-        path: "/",
+        path: "/login",
+        element: <Login />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/register",
+        element: <Register />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/forgot-password",
+        element: <ForgotPassword />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/reset-password",
+        element: <ResetPassword />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/auth/callback",
+        element: <AuthCallback />,
+        errorElement: <RouteErrorPage />,
+    },
 
-        Component: EnterpriseLayout,
+    // ========================================================
+    // EASY WMS ACADEMY
+    // ========================================================
 
+    {
+        path: "/help",
+        element: <EasyWMS />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/easy-wms",
+        element: <Navigate to="/help" replace />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/academy",
+        element: <Navigate to="/help" replace />,
+        errorElement: <RouteErrorPage />,
+    },
+
+    // ========================================================
+    // PUBLIC MARKETING PAGES
+    // ========================================================
+
+    {
+        path: "/features",
+        element: <MarketingPage slug="features" />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/features/:slug",
+        element: <MarketingPage />,
+        errorElement: <RouteErrorPage />,
+    },
+
+    // ========================================================
+    // COMPETITOR COMPARISON PAGES
+    // ========================================================
+
+    {
+        path: "/compare",
+        element: <MarketingPage slug="compare" />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/compare/:slug",
+        element: <MarketingPage />,
+        errorElement: <RouteErrorPage />,
+    },
+
+    // ========================================================
+    // ENTERPRISE PRICING AND FINANCIAL CALCULATORS
+    // ========================================================
+
+    {
+        path: "/pricing",
+        element: <MarketingPage slug="pricing" />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/roi-calculator",
+        element: <MarketingPage slug="roi-calculator" />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/total-cost-of-ownership",
+        element: (
+            <MarketingPage slug="total-cost-of-ownership" />
+        ),
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/enterprise-pricing",
+        element: <Navigate to="/pricing" replace />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/calculators",
+        element: <Navigate to="/roi-calculator" replace />,
+        errorElement: <RouteErrorPage />,
+    },
+
+    // ========================================================
+    // WAREHOUSE INTEGRATIONS
+    // ========================================================
+
+    {
+        path: "/integrations",
+        element: <MarketingPage slug="integrations" />,
+        errorElement: <RouteErrorPage />,
+    },
+
+    // ========================================================
+    // WHY EASY WMS
+    // ========================================================
+
+    {
+        path: "/why-easy-wms",
+        element: <MarketingPage slug="why-easy-wms" />,
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/why-wcm",
+        element: <Navigate to="/why-easy-wms" replace />,
+        errorElement: <RouteErrorPage />,
+    },
+
+    // ========================================================
+    // INDUSTRY AND SOLUTION SEO PAGES
+    // ========================================================
+
+    {
+        path: "/enterprise-warehouse-management",
+        element: (
+            <MarketingPage slug="enterprise-warehouse-management" />
+        ),
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/warehouse-management-for-beginners",
+        element: (
+            <MarketingPage slug="warehouse-management-for-beginners" />
+        ),
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/warehouse-management-for-small-business",
+        element: (
+            <MarketingPage slug="warehouse-management-for-small-business" />
+        ),
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/warehouse-management-for-3pl",
+        element: (
+            <MarketingPage slug="warehouse-management-for-3pl" />
+        ),
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/warehouse-management-training",
+        element: (
+            <MarketingPage slug="warehouse-management-training" />
+        ),
+        errorElement: <RouteErrorPage />,
+    },
+
+    // ========================================================
+    // LOCATION VIDEO INTELLIGENCE
+    // ========================================================
+
+    {
+        path: "/warehouse-video-management",
+        element: (
+            <MarketingPage slug="warehouse-video-management" />
+        ),
+        errorElement: <RouteErrorPage />,
+    },
+    {
+        path: "/location-video",
+        element: (
+            <Navigate to="/features/location-video" replace />
+        ),
+        errorElement: <RouteErrorPage />,
+    },
+
+    // ========================================================
+    // PROTECTED APPLICATION ROUTES
+    // ========================================================
+
+    {
+        element: <ProtectedRoute />,
         errorElement: <RouteErrorPage />,
 
         children: [
-            {
-                index: true,
-                Component: DashboardPage
-            },
+            // ================================================
+            // WAREHOUSE WORKSPACE MANAGEMENT
+            // ================================================
 
             {
-                path: "dashboard",
-                Component: DashboardPage
+                path: "/warehouses",
+                element: <Warehouses />,
+                errorElement: <RouteErrorPage />,
+            },
+            {
+                path: "/onboarding",
+                element: <Onboarding />,
+                errorElement: <RouteErrorPage />,
             },
 
-            {
-                path: "map",
-                Component: Home
-            },
+            // ================================================
+            // WAREHOUSE ACCESS CONTROL
+            // ================================================
 
             {
-                path: "search",
-                Component: WarehouseSearchPage
-            },
+                element: <WarehouseGuard />,
+                errorElement: <RouteErrorPage />,
 
-            {
-                path: "locations",
-                Component: LocationsPage
-            },
+                children: [
+                    // ========================================
+                    // CLOUD DATA INTEGRATION CONTROL
+                    // ========================================
 
-            {
-                path: "exceptions",
-                Component: ExceptionsPage
-            },
+                    {
+                        element: <CloudIntegrationGuard />,
+                        errorElement: <RouteErrorPage />,
 
-            {
-                path: "analytics",
-                Component: AnalyticsPage
-            },
+                        children: [
+                            // ================================
+                            // ENTERPRISE APPLICATION LAYOUT
+                            // ================================
 
-            {
-                path: "editor",
-                Component: Editor
-            },
+                            {
+                                path: "/",
+                                Component: EnterpriseLayout,
+                                errorElement: <RouteErrorPage />,
 
-            {
-                path: "system",
-                Component: SystemPage
-            },
+                                children: [
+                                    // ========================
+                                    // COMMAND CENTER
+                                    // ========================
 
-            {
-                path: "*",
-                Component: NotFoundPage
-            }
-        ]
-    }
+                                    {
+                                        index: true,
+                                        Component: DashboardPage,
+                                    },
+                                    {
+                                        path: "dashboard",
+                                        Component: DashboardPage,
+                                    },
+
+                                    // ========================
+                                    // VISUAL WAREHOUSE MAP
+                                    // ========================
+
+                                    {
+                                        path: "map",
+                                        Component: Home,
+                                    },
+
+                                    // ========================
+                                    // WAREHOUSE SEARCH
+                                    // ========================
+
+                                    {
+                                        path: "search",
+                                        Component: WarehouseSearchPage,
+                                    },
+
+                                    // ========================
+                                    // STORAGE LOCATIONS
+                                    // ========================
+
+                                    {
+                                        path: "locations",
+                                        Component: LocationsPage,
+                                    },
+
+                                    // ========================
+                                    // EXCEPTION MANAGEMENT
+                                    // ========================
+
+                                    {
+                                        path: "exceptions",
+                                        Component: ExceptionsPage,
+                                    },
+
+                                    // ========================
+                                    // WAREHOUSE ANALYTICS
+                                    // ========================
+
+                                    {
+                                        path: "analytics",
+                                        Component: AnalyticsPage,
+                                    },
+
+                                    // ========================
+                                    // WAREHOUSE DESIGN STUDIO
+                                    // ========================
+
+                                    {
+                                        element: <LayoutEditorGuard />,
+
+                                        children: [
+                                            {
+                                                path: "editor",
+                                                Component: Editor,
+                                            },
+                                        ],
+                                    },
+
+                                    // ========================
+                                    // SYSTEM ADMINISTRATION
+                                    // ========================
+
+                                    {
+                                        path: "system",
+                                        Component: SystemPage,
+                                    },
+                                ],
+                            },
+                        ],
+                    },
+                ],
+            },
+        ],
+    },
+
+    // ========================================================
+    // GLOBAL PAGE NOT FOUND
+    // ========================================================
+
+    {
+        path: "*",
+        element: <NotFoundPage />,
+        errorElement: <RouteErrorPage />,
+    },
 ]);
 
 /* =========================================================
@@ -3543,9 +3902,11 @@ export function App() {
                 >
                     <GlobalErrorNotifications />
 
-                    <DialogsProvider>
-                        <RouterProvider router={router} />
-                    </DialogsProvider>
+                    <AuthProvider>
+                        <DialogsProvider>
+                            <RouterProvider router={router} />
+                        </DialogsProvider>
+                    </AuthProvider>
                 </SnackbarProvider>
             </ApplicationErrorBoundary>
         </ThemeProvider>
@@ -3555,3 +3916,4 @@ export function App() {
 /* =========================================================
    END OF WCM ENTERPRISE APPLICATION
    ========================================================= */
+export default App;

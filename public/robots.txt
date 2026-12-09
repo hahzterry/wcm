@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Disallow: /login
+Disallow: /register
+Disallow: /reset-password
+Disallow: /forgot-password
+Disallow: /auth/
+Disallow: /editor
+Disallow: /warehouses
+Disallow: /onboarding
+
+Sitemap: https://wms.video/sitemap.xml
