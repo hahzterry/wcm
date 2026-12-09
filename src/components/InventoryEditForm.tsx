@@ -77,7 +77,7 @@ import { MaterialAutocomplete } from "./MaterialAutocomplete";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    INVENTORY CONFIGURATION CENTER
    ========================================================= */
 
@@ -1135,7 +1135,7 @@ export const InventoryEditForm =
 
                     } catch (error) {
                         console.error(
-                            "[WCM Intelligence] Inventory save failed.",
+                            "[VID WMS] Inventory save failed.",
                             error
                         );
 

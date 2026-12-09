@@ -70,7 +70,7 @@ import { ShelfEditionForm } from "./ShelfEditionForm";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    RACK MANAGEMENT CENTER
 
    - English interface
@@ -499,7 +499,7 @@ function ShelfEditionDialogContent(props: Props) {
                 await onClose();
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Rack dialog close failed.",
+                    "[VID WMS] Rack dialog close failed.",
                     error
                 );
 
@@ -577,7 +577,7 @@ function ShelfEditionDialogContent(props: Props) {
 
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Rack update failed.",
+                    "[VID WMS] Rack update failed.",
                     error
                 );
 
@@ -688,7 +688,7 @@ function ShelfEditionDialogContent(props: Props) {
                                 lineHeight: 1.5,
                             }}
                         >
-                            WCM INTELLIGENCE
+                            VID WMS
                         </Typography>
 
                         <Typography

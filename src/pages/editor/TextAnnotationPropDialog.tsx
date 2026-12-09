@@ -67,7 +67,7 @@ import {
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    WAREHOUSE LABEL DESIGN STUDIO
 
    Features:
@@ -1080,7 +1080,7 @@ function TextAnnotationEditor(props: Props) {
 
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Text annotation close failed.",
+                    "[VID WMS] Text annotation close failed.",
                     error
                 );
 
@@ -1199,7 +1199,7 @@ function TextAnnotationEditor(props: Props) {
 
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Text annotation apply failed.",
+                    "[VID WMS] Text annotation apply failed.",
                     error
                 );
 
@@ -1316,7 +1316,7 @@ function TextAnnotationEditor(props: Props) {
                                 lineHeight: 1.5,
                             }}
                         >
-                            WCM INTELLIGENCE
+                            VID WMS
                         </Typography>
 
                         <Typography

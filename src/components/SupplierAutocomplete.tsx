@@ -49,7 +49,7 @@ import { getDisplayName } from "../utils";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    SMART SUPPLIER AUTOCOMPLETE
 
    Supplier search and warehouse inventory intelligence.

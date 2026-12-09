@@ -735,7 +735,7 @@ function MarketingNavigation() {
                             whiteSpace: "nowrap",
                         }}
                     >
-                        EASY WMS
+                        VID WMS
                     </Button>
 
                     <Stack
@@ -1013,7 +1013,7 @@ function ValuePropositions() {
     return (
         <Box sx={sectionSpacing}>
             <SectionHeading
-                eyebrow="Why EASY WMS"
+                eyebrow="Why VID WMS"
                 title="Warehouse management should be understandable."
                 description="Designed around visual information, accessible workflows and enterprise operational intelligence."
             />
@@ -1128,8 +1128,8 @@ function FeatureComparison({
                 eyebrow="Feature comparison"
                 title={
                     competitorName
-                        ? `Evaluate EASY WMS against ${competitorName}`
-                        : "EASY WMS vs enterprise warehouse software"
+                        ? `Evaluate VID WMS against ${competitorName}`
+                        : "VID WMS vs enterprise warehouse software"
                 }
                 description="Every feature includes a plain-English explanation so warehouse professionals and beginners can understand its operational purpose."
             />
@@ -1280,7 +1280,7 @@ function FeatureComparison({
 
                             <TableCell align="center">
                                 <strong>
-                                    EASY WMS
+                                    VID WMS
                                 </strong>
                             </TableCell>
 
@@ -1463,7 +1463,7 @@ function CompetitorDirectory() {
                                     )
                                 }
                             >
-                                Compare with EASY WMS
+                                Compare with VID WMS
                             </Button>
 
                             <Button
@@ -2014,7 +2014,7 @@ function EnterpriseROICalculator() {
                 <TextField
                     select
                     fullWidth
-                    label="EASY WMS plan"
+                    label="VID WMS plan"
                     value={planId}
                     onChange={(event) =>
                         selectPlan(
@@ -2517,11 +2517,11 @@ function CompetitorQuoteCalculator() {
         },
         {
             key: "easyImplementation",
-            label: "EASY WMS implementation ($)",
+            label: "VID WMS implementation ($)",
         },
         {
             key: "easyAnnualOtherCosts",
-            label: "EASY WMS additional annual costs ($)",
+            label: "VID WMS additional annual costs ($)",
         },
         {
             key: "years",
@@ -2534,7 +2534,7 @@ function CompetitorQuoteCalculator() {
     return (
         <CalculatorPanel
             title="Competitive enterprise quotation"
-            description="Compare an actual vendor quotation against an illustrative EASY WMS pricing target."
+            description="Compare an actual vendor quotation against an illustrative VID WMS pricing target."
             icon={
                 <BusinessRounded
                     color="primary"
@@ -2610,7 +2610,7 @@ function CompetitorQuoteCalculator() {
                                 </TableCell>
 
                                 <TableCell>
-                                    EASY WMS target
+                                    VID WMS target
                                 </TableCell>
                             </TableRow>
                         </TableHead>
@@ -2790,7 +2790,7 @@ function VideoIntelligenceCalculator() {
             <Stack spacing={3}>
                 <Alert severity="info">
                     Location Video Intelligence is
-                    a planned EASY WMS capability.
+                    a planned VID WMS capability.
                 </Alert>
 
                 <Box sx={responsiveGrid}>
@@ -3023,7 +3023,7 @@ function MultiYearROICalculator() {
     return (
         <CalculatorPanel
             title="Multi-year enterprise ROI"
-            description="Evaluate the potential long-term financial value of your EASY WMS investment."
+            description="Evaluate the potential long-term financial value of your VID WMS investment."
             icon={
                 <TrendingUpRounded
                     color="primary"
@@ -3364,7 +3364,7 @@ function IntegrationDirectory() {
             <SectionHeading
                 eyebrow="Warehouse connectivity"
                 title="Connect existing warehouse information"
-                description="EASY WMS is designed to work with normalized warehouse information from established systems and custom data sources."
+                description="VID WMS is designed to work with normalized warehouse information from established systems and custom data sources."
             />
 
             <Box sx={responsiveGrid}>
@@ -3648,7 +3648,7 @@ function FeatureDirectory() {
         <Box sx={sectionSpacing}>
             <SectionHeading
                 eyebrow="Explore the platform"
-                title="Discover EASY WMS capabilities"
+                title="Discover VID WMS capabilities"
                 description="Learn how each warehouse capability is intended to address real operational requirements."
             />
 
@@ -3775,7 +3775,7 @@ function FrequentlyAskedQuestions() {
         <Box sx={sectionSpacing}>
             <SectionHeading
                 eyebrow="Frequently asked questions"
-                title="Everything you need to know about EASY WMS"
+                title="Everything you need to know about VID WMS"
             />
 
             {pricingFAQs.map((faq) => (
@@ -3877,7 +3877,7 @@ function MarketingCTA() {
                 intelligence, evaluate proposed
                 deployment costs and learn
                 warehouse management through
-                EASY WMS Academy.
+                VID WMS Academy.
             </Typography>
 
             <Stack
@@ -3982,7 +3982,7 @@ function MarketingFooter() {
             title: "Education",
             links: [
                 {
-                    label: "EASY WMS Academy",
+                    label: "VID WMS Academy",
                     path: "/help",
                 },
                 {
@@ -4024,7 +4024,7 @@ function MarketingFooter() {
                                 variant="h5"
                                 fontWeight={900}
                             >
-                                EASY WMS
+                                VID WMS
                             </Typography>
                         </Stack>
 
@@ -4089,7 +4089,7 @@ function MarketingFooter() {
                     sx={{ lineHeight: 1.8 }}
                 >
                     © {new Date().getFullYear()}{" "}
-                    EASY WMS. All rights reserved.
+                    VID WMS. All rights reserved.
                     Independent development-stage
                     warehouse software project.
                     Competitor names belong to their
@@ -4141,7 +4141,7 @@ function MarketingNotFound() {
                         navigate("/features")
                     }
                 >
-                    Explore EASY WMS
+                    Explore VID WMS
                 </Button>
             </Stack>
         </Container>
@@ -4286,7 +4286,7 @@ function MarketingPageContent({
                             <ImplementationServices />
 
                             <SectionHeading
-                                title="Will EASY WMS pay for itself?"
+                                title="Will VID WMS pay for itself?"
                                 description="Enter your warehouse information to evaluate the potential return on your enterprise investment."
                             />
 

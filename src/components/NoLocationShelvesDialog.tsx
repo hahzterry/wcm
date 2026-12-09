@@ -87,7 +87,7 @@ import { ShelfEditionDialog } from "./ShelfEditionDialog";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    Rack Exception Control Center
 
    Unassigned rack monitoring
@@ -1385,7 +1385,7 @@ function NoLocationShelvesDialogContent(
 
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Unable to edit rack.",
+                    "[VID WMS] Unable to edit rack.",
                     error
                 );
 
@@ -1441,7 +1441,7 @@ function NoLocationShelvesDialogContent(
 
         } catch (error) {
             console.error(
-                "[WCM Intelligence] Rack export failed.",
+                "[VID WMS] Rack export failed.",
                 error
             );
 
@@ -1909,7 +1909,7 @@ function NoLocationShelvesDialogContent(
                                 letterSpacing: 1.1,
                             }}
                         >
-                            WCM INTELLIGENCE
+                            VID WMS
                         </Typography>
 
                         <Typography

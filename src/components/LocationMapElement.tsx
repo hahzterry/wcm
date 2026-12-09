@@ -53,7 +53,7 @@ import {
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    Warehouse Location Visualization Engine
 
    Features:
@@ -673,7 +673,7 @@ function LocationTooltip({
                         variant="caption"
                         color="text.secondary"
                     >
-                        WCM Intelligence
+                        VID WMS
                     </Typography>
 
                     <Typography

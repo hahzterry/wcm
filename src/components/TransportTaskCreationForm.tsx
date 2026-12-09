@@ -68,7 +68,7 @@ import { ShelfAutocomplete } from "./ShelfAutocomplete";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    TRANSPORT TASK CREATION FORM
 
    Warehouse movement validation
@@ -1154,7 +1154,7 @@ export const TransportTaskCreationForm =
                     } catch (error) {
 
                         console.error(
-                            "[WCM Intelligence] Transport task creation failed.",
+                            "[VID WMS] Transport task creation failed.",
                             error
                         );
 

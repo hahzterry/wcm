@@ -58,7 +58,7 @@ import {
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    TRANSPORT DISPATCH STUDIO
 
    Warehouse movement creation
@@ -330,7 +330,7 @@ function TransportTaskCreationDialogContent(
                 await onClose();
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Unable to close transport dialog.",
+                    "[VID WMS] Unable to close transport dialog.",
                     error
                 );
 
@@ -407,7 +407,7 @@ function TransportTaskCreationDialogContent(
 
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Transport operation failed.",
+                    "[VID WMS] Transport operation failed.",
                     error
                 );
 
@@ -560,7 +560,7 @@ function TransportTaskCreationDialogContent(
                                 letterSpacing: 1.1,
                             }}
                         >
-                            WCM INTELLIGENCE
+                            VID WMS
                         </Typography>
 
                         <Typography

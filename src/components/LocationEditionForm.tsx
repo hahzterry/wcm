@@ -76,7 +76,7 @@ import { textFieldSlotProps } from "./props";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    LOCATION CONFIGURATION MANAGER
 
    Features:
@@ -1508,7 +1508,7 @@ export const LocationEditionForm = forwardRef<
 
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Location configuration failed.",
+                    "[VID WMS] Location configuration failed.",
                     error
                 );
 
@@ -1611,7 +1611,7 @@ export const LocationEditionForm = forwardRef<
                                             lineHeight: 1.5,
                                         }}
                                     >
-                                        WCM INTELLIGENCE
+                                        VID WMS
                                     </Typography>
 
                                     <Typography
@@ -1882,7 +1882,7 @@ export const LocationEditionForm = forwardRef<
                                             variant="caption"
                                             color="text.secondary"
                                         >
-                                            WCM Intelligence
+                                            VID WMS
                                         </Typography>
 
                                         <Typography
@@ -2649,7 +2649,7 @@ export const LocationEditionForm = forwardRef<
                         color="text.secondary"
                         textAlign="center"
                     >
-                        WCM Intelligence · Warehouse
+                        VID WMS · Warehouse
                         Location Management
                     </Typography>
 

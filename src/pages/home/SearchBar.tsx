@@ -63,7 +63,7 @@ import {
 import { useNavigate } from "react-router";
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    Enterprise Warehouse Intelligence Search
    ========================================================= */
 

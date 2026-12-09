@@ -73,7 +73,7 @@ import { LocationItem } from "./LocationItem";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    Warehouse Design Studio — Location Library
 
    Features:
@@ -1002,7 +1002,7 @@ export function Sidebar({
             } catch (error) {
 
                 console.error(
-                    "[WCM Intelligence] Layout save failed.",
+                    "[VID WMS] Layout save failed.",
                     error
                 );
 
@@ -1196,7 +1196,7 @@ export function Sidebar({
                                     "uppercase",
                             }}
                         >
-                            WCM Intelligence
+                            VID WMS
                         </Typography>
 
                         <Typography

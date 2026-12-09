@@ -368,7 +368,7 @@ export function Home() {
                                         letterSpacing: 1.5,
                                     }}
                                 >
-                                    WCM Intelligence
+                                    VID WMS
                                 </Typography>
 
                                 <Typography
@@ -854,7 +854,7 @@ export function Home() {
                         variant="caption"
                         color="text.secondary"
                     >
-                        WCM Intelligence • Warehouse Operations
+                        VID WMS • Warehouse Operations
                         Platform
                     </Typography>
 

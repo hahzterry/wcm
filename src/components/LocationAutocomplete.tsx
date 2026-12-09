@@ -49,7 +49,7 @@ import {
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    SMART LOCATION AUTOCOMPLETE
 
    Warehouse location search and operational intelligence.
@@ -190,7 +190,7 @@ interface RankedLocation {
 /* =========================================================
    3. STATUS CONFIGURATION
 
-   Matches the WCM Intelligence warehouse map palette.
+   Matches the VID WMS warehouse map palette.
    ========================================================= */
 
 const STATUS_CONFIG = {

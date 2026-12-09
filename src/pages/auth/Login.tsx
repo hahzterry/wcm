@@ -147,7 +147,7 @@ export default function Login() {
                 </Button>
 
                 <Typography textAlign="center" variant="body2">
-                    New to WCM Intelligence?{" "}
+                    New to VID WMS?{" "}
                     <Link to="/register">
                         Create an account
                     </Link>

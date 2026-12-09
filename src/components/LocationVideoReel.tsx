@@ -1835,7 +1835,7 @@ function ReelContent({
                 color="text.secondary"
                 textAlign="center"
             >
-                WCM Intelligence · Location Video Intelligence
+                VID WMS · Location Video Intelligence
             </Typography>
 
         </Stack>

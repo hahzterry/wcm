@@ -172,7 +172,7 @@ export default function Warehouses() {
                             variant="h6"
                             fontWeight={800}
                         >
-                            WCM Intelligence
+                            VID WMS
                         </Typography>
                     </Stack>
 

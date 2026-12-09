@@ -72,7 +72,7 @@ export default function ResetPassword() {
     return (
         <AuthLayout
             title="Choose a new password"
-            subtitle="Secure your WCM Intelligence account."
+            subtitle="Secure your VID WMS account."
         >
             {loading ? (
                 <CircularProgress />

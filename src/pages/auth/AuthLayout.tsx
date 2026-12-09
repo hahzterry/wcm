@@ -62,7 +62,7 @@ export function AuthLayout({
                                 variant="h6"
                                 fontWeight={800}
                             >
-                                WCM Intelligence
+                                VID WMS
                             </Typography>
 
                             <Typography
@@ -95,7 +95,7 @@ export function AuthLayout({
                         color="text.secondary"
                         textAlign="center"
                     >
-                        © {new Date().getFullYear()} WCM Intelligence
+                        © {new Date().getFullYear()} VID WMS
                         · Secure warehouse workspace
                     </Typography>
                 </Stack>

@@ -65,7 +65,7 @@ import { textFieldSlotProps } from "./props";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    MATERIAL INTELLIGENCE SELECTOR
 
    Material identification, inventory visibility,

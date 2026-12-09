@@ -59,7 +59,7 @@ import { InventoryEditForm } from "./InventoryEditForm";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    Inventory Management Studio
 
    Inventory creation
@@ -304,7 +304,7 @@ function InventoryEditDialogContent(props: Props) {
 
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Inventory operation failed.",
+                    "[VID WMS] Inventory operation failed.",
                     error
                 );
 
@@ -510,7 +510,7 @@ function InventoryEditDialogContent(props: Props) {
                                 letterSpacing: 1.1,
                             }}
                         >
-                            WCM INTELLIGENCE
+                            VID WMS
                         </Typography>
 
                         <Typography

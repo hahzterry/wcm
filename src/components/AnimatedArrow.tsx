@@ -17,7 +17,7 @@ import type {
  * Original arrow geometry approach adapted from:
  * https://github.com/Little-Languages/quiver
  *
- * WCM Intelligence
+ * VID WMS
  * Warehouse Transport Visualization
  */
 

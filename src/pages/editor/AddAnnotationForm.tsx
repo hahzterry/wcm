@@ -61,7 +61,7 @@ import { generateId } from "../../utils";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    SMART ANNOTATION BUILDER
 
    Features:
@@ -1334,7 +1334,7 @@ export function AddAnnotationForm({
 
         } catch (error) {
             console.error(
-                "[WCM Intelligence] Annotation creation failed.",
+                "[VID WMS] Annotation creation failed.",
                 error
             );
 
@@ -1437,7 +1437,7 @@ export function AddAnnotationForm({
                                             lineHeight: 1.5,
                                         }}
                                     >
-                                        WCM INTELLIGENCE
+                                        VID WMS
                                     </Typography>
 
                                     <Typography

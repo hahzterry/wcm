@@ -72,7 +72,7 @@ import { LocationEditionForm } from "./LocationEditionForm";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    LOCATION CONFIGURATION CENTER
 
    Features:
@@ -525,7 +525,7 @@ function LocationEditionDialogContent(props: Props) {
                 await onClose();
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Location dialog close failed.",
+                    "[VID WMS] Location dialog close failed.",
                     error
                 );
 
@@ -609,7 +609,7 @@ function LocationEditionDialogContent(props: Props) {
 
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Location configuration failed.",
+                    "[VID WMS] Location configuration failed.",
                     error
                 );
 
@@ -736,7 +736,7 @@ function LocationEditionDialogContent(props: Props) {
                                 lineHeight: 1.5,
                             }}
                         >
-                            WCM INTELLIGENCE
+                            VID WMS
                         </Typography>
 
                         <Typography

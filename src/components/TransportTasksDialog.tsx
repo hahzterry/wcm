@@ -98,7 +98,7 @@ import {
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    Transportation Control Tower
 
    React-compatible state management
@@ -1752,7 +1752,7 @@ function TransportTasksDialogContent(
             );
         } catch (error) {
             console.error(
-                "[WCM Intelligence] Unable to open task details.",
+                "[VID WMS] Unable to open task details.",
                 error
             );
 
@@ -1912,7 +1912,7 @@ function TransportTasksDialogContent(
             );
         } catch (error) {
             console.error(
-                "[WCM Intelligence] Task interruption failed.",
+                "[VID WMS] Task interruption failed.",
                 error
             );
 
@@ -1958,7 +1958,7 @@ function TransportTasksDialogContent(
             );
         } catch (error) {
             console.error(
-                "[WCM Intelligence] CSV export failed.",
+                "[VID WMS] CSV export failed.",
                 error
             );
 
@@ -2138,7 +2138,7 @@ function TransportTasksDialogContent(
                                 letterSpacing: 1.1,
                             }}
                         >
-                            WCM INTELLIGENCE
+                            VID WMS
                         </Typography>
 
                         <Typography

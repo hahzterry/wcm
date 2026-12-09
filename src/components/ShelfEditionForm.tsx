@@ -88,7 +88,7 @@ import { LocationAutocomplete } from "./LocationAutocomplete";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    RACK CONFIGURATION ENGINE
 
    - English localization
@@ -1308,7 +1308,7 @@ export const ShelfEditionForm =
 
                     } catch (error) {
                         console.error(
-                            "[WCM Intelligence] Rack configuration failed.",
+                            "[VID WMS] Rack configuration failed.",
                             error
                         );
 

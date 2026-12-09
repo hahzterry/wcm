@@ -39,7 +39,7 @@ import { scaleAtom } from "../../store";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    Enterprise Warehouse Map Navigation
    ========================================================= */
 
@@ -81,7 +81,7 @@ const DEFAULT_ZOOM = 1;
 /* =========================================================
    2. WAREHOUSE STATUS LEGEND
 
-   Colors match the WCM Intelligence map stylesheet.
+   Colors match the VID WMS map stylesheet.
    ========================================================= */
 
 interface WarehouseStatus {

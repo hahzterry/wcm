@@ -1,5 +1,5 @@
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    CENTRALIZED WAREHOUSE STATUS AND EVENT SYSTEM
 
    - English localization
@@ -532,7 +532,7 @@ export type LocationStatus =
 /* =========================================================
    14. LOCATION STATUS METADATA
 
-   Matches the WCM Intelligence warehouse map palette.
+   Matches the VID WMS warehouse map palette.
    ========================================================= */
 
 export const locationStatusMetadata: Record<
@@ -853,7 +853,7 @@ export function isGlobalEventType(
    20. UNIFIED EVENT TYPE
    ========================================================= */
 
-export type WCMEventType =
+export type VID WMSEventType =
     | GlobalEventType
     | CustomEventType
     | WarehouseEventType;

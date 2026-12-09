@@ -582,7 +582,7 @@ export function Editor() {
                     >
                         {lastSaved
                             ? `Last saved: ${lastSaved.toLocaleTimeString()}`
-                            : "WCM Intelligence • Layout Editor"}
+                            : "VID WMS • Layout Editor"}
                     </Typography>
                 </Stack>
             </Box>

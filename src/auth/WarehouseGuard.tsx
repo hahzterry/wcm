@@ -481,7 +481,7 @@ export function WarehouseGuard() {
                         variant="h4"
                         fontWeight={800}
                     >
-                        WCM Intelligence
+                        VID WMS
                     </Typography>
 
                     <CircularProgress size={36} />

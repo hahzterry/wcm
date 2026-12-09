@@ -47,7 +47,7 @@ import {
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
 
    Warehouse Design Studio
    Draggable Location Library Component
@@ -187,7 +187,7 @@ function determineLocationStatus(
 
 
 /* =========================================================
-   5. WCM INTELLIGENCE COLOR SYSTEM
+   5. VID WMS COLOR SYSTEM
    ========================================================= */
 
 function getStatusConfig(

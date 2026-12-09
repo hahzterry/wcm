@@ -106,7 +106,7 @@ import {
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    Enterprise Warehouse Design Canvas
    ========================================================= */
 
@@ -1429,7 +1429,7 @@ export function MapCanvas({
                 );
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Layout save failed:",
+                    "[VID WMS] Layout save failed:",
                     error
                 );
 

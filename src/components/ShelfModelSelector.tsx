@@ -70,7 +70,7 @@ import { textFieldSlotProps } from "./props";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    RACK COMPATIBILITY INTELLIGENCE SELECTOR
 
    Warehouse storage configuration

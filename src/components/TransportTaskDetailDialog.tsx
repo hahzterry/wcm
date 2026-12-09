@@ -100,7 +100,7 @@ import { DialogCloseButton } from "./DialogCloseButton";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    TRANSPORT TRACKING CENTER
 
    Live task state
@@ -839,7 +839,7 @@ function TransportTaskDetailDialogContent(
 
         } catch (error) {
             console.error(
-                "[WCM] Unable to close transport dialog.",
+                "[VID WMS] Unable to close transport dialog.",
                 error
             );
 
@@ -944,7 +944,7 @@ function TransportTaskDetailDialogContent(
 
         } catch (error) {
             console.error(
-                "[WCM] Clipboard operation failed.",
+                "[VID WMS] Clipboard operation failed.",
                 error
             );
 
@@ -1234,7 +1234,7 @@ function TransportTaskDetailDialogContent(
 
         } catch (error) {
             console.error(
-                "[WCM] Transport action failed.",
+                "[VID WMS] Transport action failed.",
                 error
             );
 
@@ -1362,7 +1362,7 @@ function TransportTaskDetailDialogContent(
                                 letterSpacing: 1.1,
                             }}
                         >
-                            WCM INTELLIGENCE
+                            VID WMS
                         </Typography>
 
                         <Typography

@@ -89,7 +89,7 @@ import { enqueueSnackbar } from "notistack";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    Enterprise Warehouse Visualization Engine
    ========================================================= */
 

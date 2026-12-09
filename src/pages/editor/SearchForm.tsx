@@ -48,7 +48,7 @@ import type { LocationModel } from "../../types/location";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    WAREHOUSE LOCATION FINDER
 
    - English localization

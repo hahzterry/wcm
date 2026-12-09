@@ -55,8 +55,8 @@ import { useNavigate } from "react-router";
 
 
 /* =========================================================
-   EASY WMS
-   WCM INTELLIGENCE LEARNING CENTER
+   VID WMS
+   VID WMS LEARNING CENTER
    ========================================================= */
 
 type Category =
@@ -141,7 +141,7 @@ const categories: {
     },
     {
         id: "wcm",
-        label: "Using WCM",
+        label: "Using VID WMS",
         icon: <MapRounded />,
         color: "#7C3AED",
     },
@@ -546,7 +546,7 @@ const lessons: Lesson[] = [
 
     {
         id: "using-command-center",
-        title: "Using the WCM Command Center",
+        title: "Using the VID WMS Command Center",
         category: "wcm",
         description:
             "Understand your warehouse intelligence dashboard.",
@@ -556,7 +556,7 @@ const lessons: Lesson[] = [
         importance:
             "It helps users understand warehouse conditions without reviewing multiple complicated screens.",
         steps: [
-            "Sign in to WCM Intelligence.",
+            "Sign in to VID WMS.",
             "Select your authorized warehouse.",
             "Open the Command Center.",
             "Review the warehouse map.",
@@ -733,20 +733,20 @@ const lessons: Lesson[] = [
             "Understand how external warehouse systems connect.",
         minutes: 5,
         meaning:
-            "A WMS integration transfers approved warehouse information from an external system into WCM Intelligence.",
+            "A WMS integration transfers approved warehouse information from an external system into VID WMS.",
         importance:
             "It allows customers to visualize warehouse information without necessarily replacing their existing WMS.",
         steps: [
             "Identify your existing WMS provider.",
             "Request approved integration access.",
             "Identify the warehouse and required data.",
-            "Map external fields to WCM fields.",
+            "Map external fields to VID WMS fields.",
             "Validate a test warehouse snapshot.",
             "Verify warehouse-specific database access.",
             "Test synchronization before production use.",
         ],
         example:
-            "An approved Blue Yonder export contains storage locations and inventory records. A configured adapter translates those records into WCM's data format.",
+            "An approved Blue Yonder export contains storage locations and inventory records. A configured adapter translates those records into VID WMS's data format.",
         tip:
             "A provider listed in Integration Readiness is not necessarily connected.",
     },
@@ -833,7 +833,7 @@ const integrations: IntegrationGuide[] = [
             "Identify the installed WMS version.",
             "Request an approved read-only integration method.",
             "Obtain sample location and inventory records.",
-            "Map external identifiers to WCM fields.",
+            "Map external identifiers to VID WMS fields.",
             "Validate the imported warehouse snapshot.",
             "Configure and test the synchronization adapter.",
         ],
@@ -866,7 +866,7 @@ const integrations: IntegrationGuide[] = [
             "Enable synchronization after approval.",
         ],
         example:
-            "An approved facility inventory export is translated into WCM location and inventory records.",
+            "An approved facility inventory export is translated into VID WMS location and inventory records.",
     },
 
     {
@@ -896,7 +896,7 @@ const integrations: IntegrationGuide[] = [
             "Test the synchronization process.",
         ],
         example:
-            "SAP storage bins can be mapped to WCM storage locations using approved external identifiers.",
+            "SAP storage bins can be mapped to VID WMS storage locations using approved external identifiers.",
     },
 
     {
@@ -924,7 +924,7 @@ const integrations: IntegrationGuide[] = [
             "Test scheduled synchronization.",
         ],
         example:
-            "An approved Oracle inventory response can be normalized into WCM inventory records.",
+            "An approved Oracle inventory response can be normalized into VID WMS inventory records.",
     },
 
     {
@@ -954,7 +954,7 @@ const integrations: IntegrationGuide[] = [
             "Configure retries and synchronization monitoring.",
         ],
         example:
-            "An API returns a list of storage locations and inventory records that a backend adapter converts into WCM's normalized format.",
+            "An API returns a list of storage locations and inventory records that a backend adapter converts into VID WMS's normalized format.",
     },
 
     {
@@ -977,7 +977,7 @@ const integrations: IntegrationGuide[] = [
             "Export approved warehouse data.",
             "Separate locations, inventory and rack records.",
             "Review spreadsheet column names.",
-            "Map columns to WCM fields.",
+            "Map columns to VID WMS fields.",
             "Validate missing or duplicate records.",
             "Preview the proposed import.",
             "Import into the authorized warehouse.",
@@ -1092,7 +1092,7 @@ const dictionary: DictionaryTerm[] = [
         fullName: "Application Programming Interface",
         definition:
             "An interface allowing software systems to exchange information.",
-        example: "WCM retrieves approved warehouse records.",
+        example: "VID WMS retrieves approved warehouse records.",
     },
     {
         term: "KPI",
@@ -1434,9 +1434,9 @@ const warehouseStatuses = [
 const faqs = [
     {
         question:
-            "Does WCM replace my existing WMS?",
+            "Does VID WMS replace my existing WMS?",
         answer:
-            "Not necessarily. WCM is designed to provide a visual intelligence layer for warehouse data. Your existing WMS may remain the authoritative system for operational transactions.",
+            "Not necessarily. VID WMS is designed to provide a visual intelligence layer for warehouse data. Your existing WMS may remain the authoritative system for operational transactions.",
     },
     {
         question:
@@ -2422,7 +2422,7 @@ function KnowledgeQuiz() {
 
 
 /* =========================================================
-   MAIN EASY WMS PAGE
+   MAIN VID WMS PAGE
    ========================================================= */
 
 type PageTab =
@@ -2669,7 +2669,7 @@ export default function EasyWMS() {
                             variant="caption"
                             sx={{ letterSpacing: 1 }}
                         >
-                            WCM INTELLIGENCE
+                            VID WMS
                         </Typography>
 
                         <Button
@@ -3323,7 +3323,7 @@ export default function EasyWMS() {
                                         "Authorized API or file export",
                                         "Data mapping and validation",
                                         "Warehouse-specific Supabase records",
-                                        "WCM Intelligence visualization",
+                                        "VID WMS visualization",
                                     ].map((stage, index) => (
 
                                         <Stack
@@ -3677,7 +3677,7 @@ export default function EasyWMS() {
 
                         <SectionTitle
                             icon={<SettingsRounded />}
-                            title="Explore WCM Intelligence"
+                            title="Explore VID WMS"
                             description="Open your warehouse tools."
                         />
 
@@ -3793,7 +3793,7 @@ export default function EasyWMS() {
                             textAlign="center"
                             sx={{ maxWidth: 700 }}
                         >
-                            Educational guidance by WCM
+                            Educational guidance by VID WMS
                             Intelligence. Actual warehouse
                             procedures, permissions and
                             WMS transactions depend on

@@ -108,13 +108,13 @@ import Onboarding from "./pages/onboarding/Onboarding";
 import Warehouses from "./pages/warehouses/Warehouses";
 
 /* =========================================================
-   WCM — WAREHOUSE INTELLIGENCE COMMAND CENTER
+   VID WMS — WAREHOUSE INTELLIGENCE COMMAND CENTER
    Enterprise Application Shell
    ========================================================= */
 
 const DRAWER_WIDTH = 260;
 
-const APP_NAME = "WCM Intelligence";
+const APP_NAME = "VID WMS";
 
 const APP_VERSION = "2.0";
 
@@ -2610,7 +2610,7 @@ function EnterpriseLayout() {
                             color="#FFFFFF"
                             letterSpacing="-0.5px"
                         >
-                            WCM
+                            VID WMS
                         </Typography>
 
                         <Typography
@@ -3149,7 +3149,7 @@ function EnterpriseLayout() {
                                     variant="caption"
                                     color="text.secondary"
                                 >
-                                    WCM Intelligence
+                                    VID WMS
                                     {" · "}
                                     Warehouse Operations Platform
                                 </Typography>
@@ -3202,7 +3202,7 @@ class ApplicationErrorBoundary extends Component<
 
     componentDidCatch(error: Error) {
         console.error(
-            "WCM application error:",
+            "VID WMS application error:",
             error
         );
     }
@@ -3248,7 +3248,7 @@ class ApplicationErrorBoundary extends Component<
                             color="text.secondary"
                             sx={{ mb: 3 }}
                         >
-                            WCM encountered an unexpected
+                            VID WMS encountered an unexpected
                             error. Reload the application
                             to restore the workspace.
                         </Typography>
@@ -3281,7 +3281,7 @@ function RouteErrorPage() {
 
     useEffect(() => {
         console.error(
-            "WCM route error:",
+            "VID WMS route error:",
             error
         );
     }, [error]);
@@ -3424,7 +3424,7 @@ function CloudIntegrationGuard() {
         <Box sx={{ maxWidth: 800, mx: "auto", p: { xs: 2, md: 4 }, mt: 5 }}>
             <Stack spacing={3}>
                 <Typography variant="overline" color="primary" fontWeight={800}>
-                    WCM Intelligence
+                    VID WMS
                 </Typography>
                 <Typography variant="h4">Warehouse Workspace</Typography>
                 <Alert severity="success">
@@ -3488,7 +3488,7 @@ const router = createBrowserRouter([
     },
 
     // ========================================================
-    // EASY WMS ACADEMY
+    // VID WMS ACADEMY
     // ========================================================
 
     {
@@ -3580,7 +3580,7 @@ const router = createBrowserRouter([
     },
 
     // ========================================================
-    // WHY EASY WMS
+    // WHY VID WMS
     // ========================================================
 
     {
@@ -3883,7 +3883,7 @@ const fallbackTheme = createEnterpriseTheme("light");
 export function App() {
     useEffect(() => {
         document.title =
-            "WCM Intelligence | Warehouse Command Center";
+            "VID WMS | Warehouse Command Center";
     }, []);
 
     return (
@@ -3914,6 +3914,6 @@ export function App() {
 }
 
 /* =========================================================
-   END OF WCM ENTERPRISE APPLICATION
+   END OF VID WMS ENTERPRISE APPLICATION
    ========================================================= */
 export default App;

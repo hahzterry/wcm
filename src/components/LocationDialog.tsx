@@ -121,7 +121,7 @@ import { getDisplayName } from "../utils";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    LOCATION INTELLIGENCE CENTER
    ========================================================= */
 
@@ -1202,7 +1202,7 @@ function LocationDialogContent({
         } catch (error) {
 
             console.error(
-                `[WCM Intelligence] ${action} failed:`,
+                `[VID WMS] ${action} failed:`,
                 error
             );
 
@@ -1739,7 +1739,7 @@ function LocationDialogContent({
                                 textTransform: "uppercase",
                             }}
                         >
-                            WCM Intelligence
+                            VID WMS
                         </Typography>
 
                         <Typography
@@ -2840,7 +2840,7 @@ function LocationDialogContent({
                                 variant="caption"
                                 color="text.secondary"
                             >
-                                WCM Intelligence
+                                VID WMS
                             </Typography>
 
                         </>

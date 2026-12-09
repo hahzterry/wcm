@@ -194,7 +194,7 @@ export function EnterprisePlans() {
                         mx: "auto",
                     }}
                 >
-                    EASY WMS is designed to make warehouse
+                    VID WMS is designed to make warehouse
                     management more accessible without
                     compromising enterprise ambitions.
                 </Typography>
@@ -623,7 +623,7 @@ export function EnterpriseCostCalculator() {
                         sx={{ mt: 1 }}
                     >
                         Calculate the complete cost of
-                        deploying EASY WMS and estimate
+                        deploying VID WMS and estimate
                         its potential operational value.
                     </Typography>
                 </Box>
@@ -1168,7 +1168,7 @@ export function CompetitiveQuoteCalculator() {
                 <Typography color="text.secondary">
                     Compare your actual enterprise WMS
                     proposal against a hypothetical
-                    EASY WMS quotation.
+                    VID WMS quotation.
                 </Typography>
 
                 <Alert severity="info">
@@ -1216,7 +1216,7 @@ export function CompetitiveQuoteCalculator() {
 
                 <Box>
                     <Typography fontWeight={800}>
-                        EASY WMS target license discount:{" "}
+                        VID WMS target license discount:{" "}
                         {discount}%
                     </Typography>
 
@@ -1238,13 +1238,13 @@ export function CompetitiveQuoteCalculator() {
                 </Box>
 
                 <NumberInput
-                    label="EASY WMS implementation ($)"
+                    label="VID WMS implementation ($)"
                     value={easySetup}
                     onChange={setEasySetup}
                 />
 
                 <NumberInput
-                    label="EASY WMS additional annual costs ($)"
+                    label="VID WMS additional annual costs ($)"
                     value={easyOther}
                     onChange={setEasyOther}
                 />
@@ -1281,7 +1281,7 @@ export function CompetitiveQuoteCalculator() {
                     }}
                 >
                     <Metric
-                        label="EASY WMS annual license"
+                        label="VID WMS annual license"
                         value={formatMoney(
                             quote.easyAnnualLicense
                         )}
@@ -1393,7 +1393,7 @@ export function CompetitiveQuoteCalculator() {
                     quotation. Compare equivalent product
                     capabilities, facilities, support,
                     transaction volumes and service
-                    commitments. EASY WMS must validate
+                    commitments. VID WMS must validate
                     the requested deployment before
                     confirming commercial terms.
                 </Alert>
@@ -1542,7 +1542,7 @@ export default function EnterprisePricing() {
                             letterSpacing: "-0.04em",
                         }}
                     >
-                        EASY WMS Enterprise Pricing
+                        VID WMS Enterprise Pricing
                     </Typography>
 
                     <Typography

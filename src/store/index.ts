@@ -32,7 +32,7 @@ import type {
 } from "../types/annotation";
 
 /* =========================================================
-   WCM — WAREHOUSE INTELLIGENCE ENGINE
+   VID WMS — WAREHOUSE INTELLIGENCE ENGINE
    Central warehouse state management
    ========================================================= */
 
@@ -2602,5 +2602,5 @@ export const clearWarehouseSelectionAtom = atom(
 );
 
 /* =========================================================
-   END OF WCM WAREHOUSE INTELLIGENCE ENGINE
+   END OF VID WMS WAREHOUSE INTELLIGENCE ENGINE
    ========================================================= */

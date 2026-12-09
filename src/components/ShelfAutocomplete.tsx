@@ -54,7 +54,7 @@ import {
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    SMART WAREHOUSE RACK AUTOCOMPLETE
 
    Operational rack search and selection.

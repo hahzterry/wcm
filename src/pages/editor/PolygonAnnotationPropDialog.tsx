@@ -63,7 +63,7 @@ import {
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    WAREHOUSE ZONE DESIGN STUDIO
 
    Features:
@@ -898,7 +898,7 @@ function PolygonAnnotationEditor(props: Props) {
 
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Annotation close failed.",
+                    "[VID WMS] Annotation close failed.",
                     error
                 );
 
@@ -984,7 +984,7 @@ function PolygonAnnotationEditor(props: Props) {
 
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Annotation apply failed.",
+                    "[VID WMS] Annotation apply failed.",
                     error
                 );
 
@@ -1100,7 +1100,7 @@ function PolygonAnnotationEditor(props: Props) {
                                 lineHeight: 1.5,
                             }}
                         >
-                            WCM INTELLIGENCE
+                            VID WMS
                         </Typography>
 
                         <Typography

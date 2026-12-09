@@ -37,7 +37,7 @@ import { textFieldSlotProps } from "./props";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    WAREHOUSE AREA AUTOCOMPLETE
 
    Features:

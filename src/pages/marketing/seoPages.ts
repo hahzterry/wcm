@@ -1,10 +1,10 @@
 // ============================================================
-// EASY WMS
+// VID WMS
 // Enterprise SEO, Features, Pricing & Financial Calculators
 // ============================================================
 
 export const BRAND = {
-    name: "EASY WMS",
+    name: "VID WMS",
     domain: "https://wms.video",
     tagline: "See your warehouse. Understand everything.",
     slogan: "Enterprise power. Simplified warehouse management.",
@@ -82,7 +82,7 @@ export const productDisclosure = {
     status: "Development-stage platform",
 
     description:
-        "EASY WMS is developing a visual-first enterprise warehouse management platform. Prototype capabilities require production validation before commercial deployment.",
+        "VID WMS is developing a visual-first enterprise warehouse management platform. Prototype capabilities require production validation before commercial deployment.",
 
     pricing:
         "Published pricing represents proposed starting prices for validated enterprise deployments.",
@@ -715,13 +715,13 @@ export const featurePages: Record<string, SEOPageData> = {
             "Interactive Warehouse Mapping Software",
 
         description:
-            "Explore EASY WMS interactive warehouse maps, storage locations, inventory visibility and color-coded warehouse operations.",
+            "Explore VID WMS interactive warehouse maps, storage locations, inventory visibility and color-coded warehouse operations.",
 
         heading:
             "See Your Warehouse. Understand Everything.",
 
         introduction:
-            "EASY WMS transforms warehouse location records into an interactive visual floor plan designed to make warehouse information easier to understand.",
+            "VID WMS transforms warehouse location records into an interactive visual floor plan designed to make warehouse information easier to understand.",
 
         keyword:
             "Interactive warehouse mapping software",
@@ -742,7 +742,7 @@ export const featurePages: Record<string, SEOPageData> = {
             "Visual Inventory Management Software",
 
         description:
-            "Explore warehouse inventory, product quantities, racks, suppliers and storage locations with EASY WMS.",
+            "Explore warehouse inventory, product quantities, racks, suppliers and storage locations with VID WMS.",
 
         heading:
             "Find Inventory Without the Guesswork",
@@ -775,7 +775,7 @@ export const featurePages: Record<string, SEOPageData> = {
             "Give Every Storage Location a Visual History",
 
         introduction:
-            "EASY WMS is developing Location Video Intelligence to associate authorized video recordings with individual mapped warehouse storage locations.",
+            "VID WMS is developing Location Video Intelligence to associate authorized video recordings with individual mapped warehouse storage locations.",
 
         keyword:
             "Warehouse location video management",
@@ -797,7 +797,7 @@ export const featurePages: Record<string, SEOPageData> = {
             "Visual Warehouse Task Management",
 
         description:
-            "Explore warehouse transport tasks, inventory movements, source locations and destinations with EASY WMS.",
+            "Explore warehouse transport tasks, inventory movements, source locations and destinations with VID WMS.",
 
         heading:
             "Understand Where Inventory Is Moving",
@@ -823,7 +823,7 @@ export const featurePages: Record<string, SEOPageData> = {
             "Warehouse Exception Management Software",
 
         description:
-            "Identify recorded warehouse exceptions, task conflicts and unassigned racks with EASY WMS.",
+            "Identify recorded warehouse exceptions, task conflicts and unassigned racks with VID WMS.",
 
         heading:
             "Find Warehouse Problems Faster",
@@ -849,7 +849,7 @@ export const featurePages: Record<string, SEOPageData> = {
             "Visual Warehouse Analytics Software",
 
         description:
-            "Explore warehouse metrics, inventory information and operational visibility with EASY WMS.",
+            "Explore warehouse metrics, inventory information and operational visibility with VID WMS.",
 
         heading:
             "Warehouse Data Everyone Can Understand",
@@ -875,7 +875,7 @@ export const featurePages: Record<string, SEOPageData> = {
             "Drag-and-Drop Warehouse Layout Designer",
 
         description:
-            "Design interactive warehouse layouts with visual storage locations, annotations and zones using EASY WMS.",
+            "Design interactive warehouse layouts with visual storage locations, annotations and zones using VID WMS.",
 
         heading:
             "Design Your Warehouse Without Coding",
@@ -901,7 +901,7 @@ export const featurePages: Record<string, SEOPageData> = {
             "Multi-Warehouse Management Software",
 
         description:
-            "Explore authorized warehouse workspaces and centralized facility access with EASY WMS.",
+            "Explore authorized warehouse workspaces and centralized facility access with VID WMS.",
 
         heading:
             "Multiple Warehouses. One Accessible Workspace.",
@@ -927,13 +927,13 @@ export const featurePages: Record<string, SEOPageData> = {
             "AI Warehouse Assistant Software",
 
         description:
-            "Explore the planned EASY WMS AI assistant for plain-English warehouse information and operational intelligence.",
+            "Explore the planned VID WMS AI assistant for plain-English warehouse information and operational intelligence.",
 
         heading:
             "Ask Your Warehouse a Question",
 
         introduction:
-            "The planned EASY WMS AI assistant is intended to make authorized warehouse information easier to explore without requiring specialized database knowledge.",
+            "The planned VID WMS AI assistant is intended to make authorized warehouse information easier to explore without requiring specialized database knowledge.",
 
         keyword:
             "AI warehouse management software",
@@ -958,7 +958,7 @@ export const featurePages: Record<string, SEOPageData> = {
             "Understand What Happened Inside Your Warehouse",
 
         introduction:
-            "EASY WMS is planning historical activity replay to help authorized users review recorded warehouse movements and operational events.",
+            "VID WMS is planning historical activity replay to help authorized users review recorded warehouse movements and operational events.",
 
         keyword:
             "Warehouse activity replay software",
@@ -977,13 +977,13 @@ export const featurePages: Record<string, SEOPageData> = {
             "Warehouse Storage Optimization Software",
 
         description:
-            "Explore planned EASY WMS storage optimization for warehouse space utilization and inventory placement.",
+            "Explore planned VID WMS storage optimization for warehouse space utilization and inventory placement.",
 
         heading:
             "Make Better Use of Every Storage Location",
 
         introduction:
-            "EASY WMS plans to support storage optimization through warehouse location information, inventory characteristics and operational activity.",
+            "VID WMS plans to support storage optimization through warehouse location information, inventory characteristics and operational activity.",
 
         keyword:
             "Warehouse storage optimization software",
@@ -1002,7 +1002,7 @@ export const featurePages: Record<string, SEOPageData> = {
             "Warehouse Barcode and QR Scanning Software",
 
         description:
-            "Explore planned EASY WMS barcode and QR scanning capabilities for inventory and warehouse locations.",
+            "Explore planned VID WMS barcode and QR scanning capabilities for inventory and warehouse locations.",
 
         heading:
             "Identify Warehouse Inventory With a Scan",
@@ -1030,10 +1030,10 @@ export const featurePages: Record<string, SEOPageData> = {
 export const generalPages: Record<string, SEOPageData> = {
     compare: {
         title:
-            "EASY WMS vs Enterprise Warehouse Management Software",
+            "VID WMS vs Enterprise Warehouse Management Software",
 
         description:
-            "Compare EASY WMS with Blue Yonder, JDA, Manhattan, SAP EWM, Oracle WMS, Infor and Mecalux.",
+            "Compare VID WMS with Blue Yonder, JDA, Manhattan, SAP EWM, Oracle WMS, Infor and Mecalux.",
 
         heading:
             "Compare Enterprise Warehouse Management Software",
@@ -1057,7 +1057,7 @@ export const generalPages: Record<string, SEOPageData> = {
 
     features: {
         title:
-            "EASY WMS Enterprise Software Features",
+            "VID WMS Enterprise Software Features",
 
         description:
             "Explore visual warehouse maps, inventory search, transport tasks, warehouse education and planned advanced intelligence.",
@@ -1087,13 +1087,13 @@ export const generalPages: Record<string, SEOPageData> = {
             "Enterprise Warehouse Management System Integrations",
 
         description:
-            "Explore planned EASY WMS integrations for Blue Yonder, JDA, Manhattan, SAP, Oracle, Infor, custom APIs and spreadsheets.",
+            "Explore planned VID WMS integrations for Blue Yonder, JDA, Manhattan, SAP, Oracle, Infor, custom APIs and spreadsheets.",
 
         heading:
             "Make Existing Warehouse Data Easier to Understand",
 
         introduction:
-            "EASY WMS is designed around normalized warehouse data. External connectors require authorization, implementation, configuration and validation.",
+            "VID WMS is designed around normalized warehouse data. External connectors require authorization, implementation, configuration and validation.",
 
         keyword:
             "Enterprise WMS integration software",
@@ -1111,7 +1111,7 @@ export const generalPages: Record<string, SEOPageData> = {
 
     "why-wcm": {
         title:
-            "Why EASY WMS | Easy-to-Use Enterprise Warehouse Software",
+            "Why VID WMS | Easy-to-Use Enterprise Warehouse Software",
 
         description:
             "Discover a visual-first approach to warehouse management designed for beginners and experienced warehouse professionals.",
@@ -1138,7 +1138,7 @@ export const generalPages: Record<string, SEOPageData> = {
 
     "warehouse-management-for-beginners": {
         title:
-            "Warehouse Management for Beginners | EASY WMS Academy",
+            "Warehouse Management for Beginners | VID WMS Academy",
 
         description:
             "Learn warehouse management basics including receiving, putaway, inventory, picking, packing and shipping.",
@@ -1147,7 +1147,7 @@ export const generalPages: Record<string, SEOPageData> = {
             "Learn Warehouse Management From the Beginning",
 
         introduction:
-            "A warehouse management system helps businesses organize, track and move products through a facility. EASY WMS Academy explains these concepts in plain English.",
+            "A warehouse management system helps businesses organize, track and move products through a facility. VID WMS Academy explains these concepts in plain English.",
 
         keyword:
             "Warehouse management for beginners",
@@ -1168,7 +1168,7 @@ export const generalPages: Record<string, SEOPageData> = {
             "Warehouse Management Software for Growing Businesses",
 
         description:
-            "Explore EASY WMS visual warehouse management tools for growing businesses and regional warehouse operations.",
+            "Explore VID WMS visual warehouse management tools for growing businesses and regional warehouse operations.",
 
         heading:
             "Make Your Growing Warehouse Easier to Manage",
@@ -1194,7 +1194,7 @@ export const generalPages: Record<string, SEOPageData> = {
             "Enterprise Warehouse Management Software for 3PL Providers",
 
         description:
-            "Explore EASY WMS visual warehouse intelligence and multi-facility visibility for third-party logistics providers.",
+            "Explore VID WMS visual warehouse intelligence and multi-facility visibility for third-party logistics providers.",
 
         heading:
             "Make Complex Logistics Easier to Understand",
@@ -1218,16 +1218,16 @@ export const generalPages: Record<string, SEOPageData> = {
 
     pricing: {
         title:
-            "Enterprise WMS Pricing | EASY WMS",
+            "Enterprise WMS Pricing | VID WMS",
 
         description:
-            "Explore proposed EASY WMS enterprise licensing from $60,000 annually, implementation costs, integration pricing and total cost of ownership.",
+            "Explore proposed VID WMS enterprise licensing from $60,000 annually, implementation costs, integration pricing and total cost of ownership.",
 
         heading:
             "Enterprise Power. Transparent Pricing.",
 
         introduction:
-            "EASY WMS is designed to compete on operational value, ease of use and total cost of ownership. Proposed annual enterprise licensing starts at $60,000, subject to validated deployment requirements.",
+            "VID WMS is designed to compete on operational value, ease of use and total cost of ownership. Proposed annual enterprise licensing starts at $60,000, subject to validated deployment requirements.",
 
         keyword:
             "Enterprise warehouse management software pricing",
@@ -1246,13 +1246,13 @@ export const generalPages: Record<string, SEOPageData> = {
 
     "roi-calculator": {
         title:
-            "Warehouse Management ROI Calculator | EASY WMS",
+            "Warehouse Management ROI Calculator | VID WMS",
 
         description:
             "Calculate potential warehouse productivity savings, implementation costs, break-even requirements and enterprise software return on investment.",
 
         heading:
-            "Calculate the Potential Value of EASY WMS",
+            "Calculate the Potential Value of VID WMS",
 
         introduction:
             "Estimate the financial impact of warehouse productivity improvements using your employee count, labor costs, expected time savings and software deployment expenses.",
@@ -1300,16 +1300,16 @@ export const generalPages: Record<string, SEOPageData> = {
 
     "enterprise-warehouse-management": {
         title:
-            "Enterprise Warehouse Management Software | EASY WMS",
+            "Enterprise Warehouse Management Software | VID WMS",
 
         description:
-            "Explore EASY WMS enterprise warehouse management, visual intelligence, multi-warehouse access and planned operational integrations.",
+            "Explore VID WMS enterprise warehouse management, visual intelligence, multi-warehouse access and planned operational integrations.",
 
         heading:
             "Enterprise Warehouse Intelligence Without Unnecessary Complexity",
 
         introduction:
-            "EASY WMS is developing an accessible enterprise warehouse management experience combining visual operational information, warehouse education and planned advanced intelligence.",
+            "VID WMS is developing an accessible enterprise warehouse management experience combining visual operational information, warehouse education and planned advanced intelligence.",
 
         keyword:
             "Enterprise warehouse management software",
@@ -1327,7 +1327,7 @@ export const generalPages: Record<string, SEOPageData> = {
 
     "warehouse-video-management": {
         title:
-            "Warehouse Video Management Software | EASY WMS",
+            "Warehouse Video Management Software | VID WMS",
 
         description:
             "Explore planned warehouse video intelligence connecting authorized recordings with individual mapped warehouse storage locations.",
@@ -1336,7 +1336,7 @@ export const generalPages: Record<string, SEOPageData> = {
             "See More Than Warehouse Data",
 
         introduction:
-            "EASY WMS is developing a location-centered approach to warehouse video management that associates authorized recordings with specific mapped storage locations.",
+            "VID WMS is developing a location-centered approach to warehouse video management that associates authorized recordings with specific mapped storage locations.",
 
         keyword:
             "Warehouse video management software",
@@ -1353,16 +1353,16 @@ export const generalPages: Record<string, SEOPageData> = {
 
     "warehouse-management-training": {
         title:
-            "Free Warehouse Management Training | EASY WMS Academy",
+            "Free Warehouse Management Training | VID WMS Academy",
 
         description:
-            "Learn warehouse management concepts, terminology and enterprise warehouse operations through EASY WMS Academy.",
+            "Learn warehouse management concepts, terminology and enterprise warehouse operations through VID WMS Academy.",
 
         heading:
             "Warehouse Management Education for Everyone",
 
         introduction:
-            "EASY WMS Academy is designed to help new warehouse employees, analysts and experienced professionals understand warehouse management concepts.",
+            "VID WMS Academy is designed to help new warehouse employees, analysts and experienced professionals understand warehouse management concepts.",
 
         keyword:
             "Free warehouse management training",
@@ -1394,16 +1394,16 @@ export const competitorPages: Record<string, SEOPageData> =
             competitor.slug,
             {
                 title:
-                    `EASY WMS vs ${competitor.name} | Enterprise WMS Comparison`,
+                    `VID WMS vs ${competitor.name} | Enterprise WMS Comparison`,
 
                 description:
-                    `Compare EASY WMS and ${competitor.name}. Explore warehouse features, visual intelligence, enterprise pricing and ownership costs.`,
+                    `Compare VID WMS and ${competitor.name}. Explore warehouse features, visual intelligence, enterprise pricing and ownership costs.`,
 
                 heading:
-                    `EASY WMS vs ${competitor.name}`,
+                    `VID WMS vs ${competitor.name}`,
 
                 introduction:
-                    `${competitor.name} is an established warehouse software offering. EASY WMS is developing a visual-first alternative focused on accessible warehouse information, operational intelligence and planned location-specific video capabilities.`,
+                    `${competitor.name} is an established warehouse software offering. VID WMS is developing a visual-first alternative focused on accessible warehouse information, operational intelligence and planned location-specific video capabilities.`,
 
                 keyword:
                     `${competitor.name} alternative`,
@@ -1463,7 +1463,7 @@ const professionalFeatures = [
     "Transport task visualization",
     "Rack and location management",
     "Warehouse operational metrics",
-    "EASY WMS Academy",
+    "VID WMS Academy",
     "Cloud authentication",
 ];
 
@@ -1584,7 +1584,7 @@ function createPlan(
 }
 
 // ============================================================
-// OFFICIAL PROPOSED EASY WMS PRICING
+// OFFICIAL PROPOSED VID WMS PRICING
 //
 // price = monthly equivalent
 // annualPrice = annual software license
@@ -1752,13 +1752,13 @@ export const plans: EnterprisePlan[] = [
 ];
 
 // ============================================================
-// FREE EASY WMS ACADEMY
+// FREE VID WMS ACADEMY
 // ============================================================
 
 export const academyPlan = {
     id: "academy",
 
-    name: "EASY WMS Academy",
+    name: "VID WMS Academy",
 
     price: 0,
 
@@ -2477,7 +2477,7 @@ export function calculateCompetitiveQuote(
 }
 
 // ============================================================
-// COMPARE AN EXISTING EASY WMS PLAN
+// COMPARE AN EXISTING VID WMS PLAN
 // AGAINST A COMPETITOR QUOTATION
 // ============================================================
 
@@ -3318,7 +3318,7 @@ export const videoUseCases = [
 ];
 
 // ============================================================
-// WHY EASY WMS
+// WHY VID WMS
 // ============================================================
 
 export const valuePropositions = [
@@ -3338,7 +3338,7 @@ export const valuePropositions = [
             "Warehouse education for everyone",
 
         description:
-            "Learn warehouse management terminology and operational concepts through EASY WMS Academy.",
+            "Learn warehouse management terminology and operational concepts through VID WMS Academy.",
 
         status:
             "Prototype",
@@ -3418,7 +3418,7 @@ export const valuePropositions = [
 export const pricingFAQs = [
     {
         question:
-            "How much does EASY WMS cost?",
+            "How much does VID WMS cost?",
 
         answer:
             "Proposed annual enterprise licensing starts at $60,000 for Professional, $180,000 for Business, $420,000 for Enterprise and $900,000 for Global Enterprise. Final pricing depends on validated deployment requirements.",
@@ -3426,7 +3426,7 @@ export const pricingFAQs = [
 
     {
         question:
-            "How much does EASY WMS implementation cost?",
+            "How much does VID WMS implementation cost?",
 
         answer:
             "Proposed implementation starts at $25,000 for Professional, $75,000 for Business, $150,000 for Enterprise and $350,000 for Global Enterprise. Additional services may be quoted separately.",
@@ -3434,39 +3434,39 @@ export const pricingFAQs = [
 
     {
         question:
-            "Is EASY WMS cheaper than Blue Yonder?",
+            "Is VID WMS cheaper than Blue Yonder?",
 
         answer:
-            "EASY WMS targets competitive pricing against equivalent enterprise quotations. Actual savings depend on licensed capabilities, facilities, users, implementation and support requirements.",
+            "VID WMS targets competitive pricing against equivalent enterprise quotations. Actual savings depend on licensed capabilities, facilities, users, implementation and support requirements.",
     },
 
     {
         question:
-            "Is EASY WMS cheaper than Manhattan WMS?",
+            "Is VID WMS cheaper than Manhattan WMS?",
 
         answer:
-            "EASY WMS aims to offer competitive ownership costs for equivalent validated deployments. A current Manhattan quotation is required to calculate a meaningful comparison.",
+            "VID WMS aims to offer competitive ownership costs for equivalent validated deployments. A current Manhattan quotation is required to calculate a meaningful comparison.",
     },
 
     {
         question:
-            "Is EASY WMS cheaper than SAP EWM?",
+            "Is VID WMS cheaper than SAP EWM?",
 
         answer:
-            "Pricing comparisons depend on SAP architecture, licensed functionality, integration requirements and customer contract terms. EASY WMS provides financial calculators for evaluating equivalent proposals.",
+            "Pricing comparisons depend on SAP architecture, licensed functionality, integration requirements and customer contract terms. VID WMS provides financial calculators for evaluating equivalent proposals.",
     },
 
     {
         question:
-            "Is EASY WMS cheaper than Oracle WMS?",
+            "Is VID WMS cheaper than Oracle WMS?",
 
         answer:
-            "Actual pricing depends on user allowances, facility requirements, licensed modules and implementation. Compare a current Oracle quotation against a proposed EASY WMS deployment.",
+            "Actual pricing depends on user allowances, facility requirements, licensed modules and implementation. Compare a current Oracle quotation against a proposed VID WMS deployment.",
     },
 
     {
         question:
-            "Does EASY WMS offer monthly subscriptions?",
+            "Does VID WMS offer monthly subscriptions?",
 
         answer:
             "Enterprise licensing is proposed on an annual or multi-year contract basis. Monthly prices represent equivalent monthly licensing costs rather than guaranteed month-to-month subscriptions.",
@@ -3482,7 +3482,7 @@ export const pricingFAQs = [
 
     {
         question:
-            "Does EASY WMS integrate with existing warehouse software?",
+            "Does VID WMS integrate with existing warehouse software?",
 
         answer:
             "Integrations are planned for Blue Yonder, JDA, Manhattan, SAP EWM, Oracle, Infor, custom APIs and spreadsheets. Each integration requires authorization, development, configuration and validation.",
@@ -3493,23 +3493,23 @@ export const pricingFAQs = [
             "What is Location Video Intelligence?",
 
         answer:
-            "Location Video Intelligence is a planned EASY WMS capability designed to associate authorized video recordings with individual mapped warehouse storage locations.",
+            "Location Video Intelligence is a planned VID WMS capability designed to associate authorized video recordings with individual mapped warehouse storage locations.",
     },
 
     {
         question:
-            "Does EASY WMS offer free warehouse training?",
+            "Does VID WMS offer free warehouse training?",
 
         answer:
-            "EASY WMS Academy provides educational warehouse management content covering terminology, inventory management, receiving, putaway, picking, packing and shipping.",
+            "VID WMS Academy provides educational warehouse management content covering terminology, inventory management, receiving, putaway, picking, packing and shipping.",
     },
 
     {
         question:
-            "Do I need warehouse management experience to use EASY WMS?",
+            "Do I need warehouse management experience to use VID WMS?",
 
         answer:
-            "EASY WMS is designed around visual warehouse information and plain-English explanations. Production warehouse roles may still require appropriate operational training.",
+            "VID WMS is designed around visual warehouse information and plain-English explanations. Production warehouse roles may still require appropriate operational training.",
     },
 
     {
@@ -3517,23 +3517,23 @@ export const pricingFAQs = [
             "Can I calculate my warehouse software ROI?",
 
         answer:
-            "Yes. EASY WMS provides financial calculation tools for estimating labor productivity value, implementation expenses, recurring costs, potential ROI and break-even requirements.",
+            "Yes. VID WMS provides financial calculation tools for estimating labor productivity value, implementation expenses, recurring costs, potential ROI and break-even requirements.",
     },
 
     {
         question:
-            "Are all advertised EASY WMS features available today?",
+            "Are all advertised VID WMS features available today?",
 
         answer:
-            "No. EASY WMS is a development-stage platform. Features are identified as prototype or planned, and production capabilities require validation before commercial deployment.",
+            "No. VID WMS is a development-stage platform. Features are identified as prototype or planned, and production capabilities require validation before commercial deployment.",
     },
 
     {
         question:
-            "Is EASY WMS affiliated with Mecalux?",
+            "Is VID WMS affiliated with Mecalux?",
 
         answer:
-            "This EASY WMS project is independently developed and is not presented as affiliated with Mecalux or its Easy WMS product.",
+            "This VID WMS project is independently developed and is not presented as affiliated with Mecalux or its Easy WMS product.",
     },
 ];
 
@@ -3573,7 +3573,7 @@ export const seoNavigation = [
     },
 
     {
-        label: "EASY WMS Academy",
+        label: "VID WMS Academy",
         href: "/help",
     },
 ];
@@ -3732,5 +3732,5 @@ export const calculatorDisclosures = {
 };
 
 // ============================================================
-// END OF EASY WMS SEO & ENTERPRISE CONFIGURATION
+// END OF VID WMS SEO & ENTERPRISE CONFIGURATION
 // ============================================================

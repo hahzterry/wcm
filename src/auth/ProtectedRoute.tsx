@@ -39,7 +39,7 @@ export function ProtectedRoute({
                     <CircularProgress />
 
                     <Typography variant="h6">
-                        WCM Intelligence
+                        VID WMS
                     </Typography>
 
                     <Typography color="text.secondary">

@@ -33,7 +33,7 @@ import { NoLocationShelvesDialog } from "../../components/NoLocationShelvesDialo
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    Enterprise Transport Operations
    ========================================================= */
 

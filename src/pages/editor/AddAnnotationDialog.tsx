@@ -59,7 +59,7 @@ import { AddAnnotationForm } from "./AddAnnotationForm";
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
    MAP ANNOTATION STUDIO
 
    - English interface
@@ -658,7 +658,7 @@ function AddAnnotationDialogContent(props: Props) {
                 await onClose();
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Annotation dialog close failed.",
+                    "[VID WMS] Annotation dialog close failed.",
                     error
                 );
 
@@ -733,7 +733,7 @@ function AddAnnotationDialogContent(props: Props) {
 
             } catch (error) {
                 console.error(
-                    "[WCM Intelligence] Annotation creation failed.",
+                    "[VID WMS] Annotation creation failed.",
                     error
                 );
 
@@ -850,7 +850,7 @@ function AddAnnotationDialogContent(props: Props) {
                                 lineHeight: 1.5,
                             }}
                         >
-                            WCM INTELLIGENCE
+                            VID WMS
                         </Typography>
 
                         <Typography

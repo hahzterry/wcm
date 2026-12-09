@@ -24,7 +24,7 @@ import type {
 
 
 /* =========================================================
-   WCM INTELLIGENCE
+   VID WMS
 
    Warehouse Transport Intelligence
    Task Arrow Manager
@@ -1165,7 +1165,7 @@ export function TaskArrowManager() {
         }
 
         console.groupCollapsed(
-            `[WCM Intelligence] Transport diagnostics (${diagnostics.length})`
+            `[VID WMS] Transport diagnostics (${diagnostics.length})`
         );
 
         console.table(
