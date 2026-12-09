@@ -3401,7 +3401,9 @@ function NotFoundPage() {
    ========================================================= */
 
 // Keep disabled until warehouse-scoped hydration and writes are verified.
-const CLOUD_INTEGRATION_READY = import.meta.env.DEV;
+const CLOUD_INTEGRATION_READY = 
+    import.meta.env.DEV ||
+    import.meta.env.VITE_ENABLE_DEMO_MODE === "true";
 
 function LayoutEditorGuard() {
     const canEdit = useAtomValue(canEditLayoutAtom);
