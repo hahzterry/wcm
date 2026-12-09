@@ -850,10 +850,18 @@ export function isGlobalEventType(
 
 
 /* =========================================================
-   20. UNIFIED EVENT TYPE
+   20. VID WMS UNIFIED EVENT TYPE
    ========================================================= */
 
-export type VID WMSEventType =
+export type VidWMSEventType =
     | GlobalEventType
     | CustomEventType
     | WarehouseEventType;
+
+/**
+ * Legacy type alias for backward compatibility.
+ * Preserves existing imports during the VID WMS rebranding.
+ *
+ * @deprecated Use VidWMSEventType instead.
+ */
+export type WCMEventType = VidWMSEventType;
